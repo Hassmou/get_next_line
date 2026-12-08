@@ -24,10 +24,10 @@
 # include <unistd.h> //pour utiliser read
 
 char	*get_next_line(int fd);
-char	*ft_substr(char const *s, unsigned int start, size_t len);
-char	*ft_strdup(const char *s);
-size_t	ft_strlen(const char *s);
+char	*ft_substr_gnl(char const *s, unsigned int start, size_t len);
+char	*ft_strdup_gnl(const char *s);
+size_t	ft_strlen_gnl(const char *s);
 char	*ft_strchr_new(const char *s, int c);
-void	ft_strjoin(char *stash, char *buff, char *res);
+void	ft_strjoin_gnl(char *stash, char *buff, char *res);
 
 #endif
