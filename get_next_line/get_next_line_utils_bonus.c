@@ -12,7 +12,7 @@
 
 #include "get_next_line_bonus.h"
 
-void	ft_strjoin(char *stash, char *buff, char *res)
+void	ft_strjoin_gnl(char *stash, char *buff, char *res)
 {
 	int	i;
 	int	j;
@@ -35,7 +35,7 @@ void	ft_strjoin(char *stash, char *buff, char *res)
 	res[j + i] = '\0';
 }
 
-size_t	ft_strlen(const char *s)
+size_t	ft_strlen_gnl(const char *s)
 {
 	size_t	i;
 
@@ -66,14 +66,14 @@ char	*ft_strchr_new(const char *s, int c)
 	return ((char *)resultat);
 }
 
-char	*ft_strdup(const char *s)
+char	*ft_strdup_gnl(const char *s)
 {
 	int		i;
 	size_t	nbr;
 	char	*p;
 
 	i = 0;
-	nbr = ft_strlen(s);
+	nbr = ft_strlen_gnl(s);
 	p = malloc(sizeof(char) * (nbr + 1));
 	if (!p)
 		return (NULL);
@@ -86,14 +86,14 @@ char	*ft_strdup(const char *s)
 	return (p);
 }
 
-char	*ft_substr(char const *s, unsigned int start, size_t len)
+char	*ft_substr_gnl(char const *s, unsigned int start, size_t len)
 {
 	size_t	i;
 	char	*p;
 
 	if (s == NULL)
 		return (NULL);
-	if (start >= ft_strlen(s))
+	if (start >= ft_strlen_gnl(s))
 	{
 		p = malloc(sizeof(char) * 1);
 		if (!p)
@@ -101,8 +101,8 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 		p[0] = '\0';
 		return (p);
 	}
-	if (len > ft_strlen(s) - start)
-		len = ft_strlen(s) - start;
+	if (len > ft_strlen_gnl(s) - start)
+		len = ft_strlen_gnl(s) - start;
 	p = malloc(sizeof(char) * (len + 1));
 	if (!p)
 		return (NULL);
